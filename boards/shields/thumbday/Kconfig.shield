@@ -1,0 +1,5 @@
+config SHIELD_THUMBDAY_LEFT
+    def_bool $(shields_list_contains,thumbday_left)
+    
+config SHIELD_THUMBDAY_RIGHT
+    def_bool $(shields_list_contains,thumbday_right)

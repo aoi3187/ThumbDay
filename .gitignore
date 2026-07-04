@@ -1,0 +1,51 @@
+# --- ZMK / Firmware Builds ---
+build/
+*.uf2
+*.bin
+*.hex
+.venv/
+__pycache__/
+
+# --- KiCad (PCB design) ---
+# Backup files
+*.bak
+*-backups/
+*.kicad_pcb-bak
+*.sch-bak
+*~
+
+# Lock files
+*.lck
+
+# Autosave files
+_autosave-*
+*.tmp
+
+# Cache & local settings
+fp-info-cache
+*.pyc
+
+# KiCad output directories (unnecessary to track unless explicitly desired)
+plot/
+gerbers/
+*.gbr
+*.drl
+*.pos
+
+# --- 3D CAD / Mechanical ---
+# FreeCAD backups
+*.FCStd1
+*.FCStd?
+
+# Blender backups
+*.blend1
+*.blend?
+
+# SolidWorks temp files
+~$*
+
+# --- OS / IDE files ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

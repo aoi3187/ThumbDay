@@ -1,0 +1,11 @@
+file_format: "1"
+id: thumbday
+name: ThumbDay
+type: shield
+url: https://github.com/aoi3187/ThumbDay
+requires: [seeeduino_xiao_ble]
+features:
+  - keys
+siblings:
+  - thumbday_left
+  - thumbday_right
