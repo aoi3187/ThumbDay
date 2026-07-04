@@ -39,7 +39,13 @@ This document describes how to assemble the **ThumbDay** keyboard.
 - **WARNING**: Ensure correct polarity (positive/negative) at every stage to avoid damaging the controller or boost module.
 - Secure the battery box and boost module inside or under the case.
 
-### 6. Switches & Keycaps (スイッチ・キーキャップの装着)
+### 6. Inter-board Connection (分割基板の接続)
+- **Solder Headers**: Solder the 6-pin PH headers (`B6B-PH-K-S`) onto both the main PCB and the thumb cluster PCB.
+- **Assemble Cable**: Cut 6 wires (AWG24) to length (about 10-15cm), strip the ends, crimp the PH contacts (`SPH-002T-P0.5L`) onto the wires, and insert them into the `PHR-6` housings on both ends.
+  * *Tip*: Using different colored wires helps prevent cross-wiring.
+- **Connect**: Connect the two sub-boards using the assembled cable. Ensure the pin order matches exactly (Pin 1 to Pin 1, Pin 2 to Pin 2, etc.) to prevent electrical short circuits.
+
+### 7. Switches & Keycaps (スイッチ・キーキャップの装着)
 - Snap switches into the switch plate first, then insert them into the hot-swap sockets on the PCB.
 - Verify that no switch pins are bent before pushing them into the sockets.
 - Mount the keycaps.

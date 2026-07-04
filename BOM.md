@@ -20,6 +20,17 @@ Below is the list of components required to build the **ThumbDay** keyboard.
 | **Keycaps** | 36 | Keycaps matching the chosen switches | Column-staggered / split layout |
 | **Rubber Feet** | 4-8 | Anti-slip feet | Placed under bottom case |
 
+## Inter-board Connection (基板間接続パーツ - 分割基板用)
+
+Since each half of the PCB splits into two parts (main board and thumb board), these connector parts are required to link them:
+
+| Component | Qty (数量) | Notes (備考) | Link / Reference |
+| :--- | :---: | :--- | :--- |
+| **PH Connector Header 6P** | 4 | 6-pin board-mount header (2 per side) | [[112806] B6B-PH-K-S (トップ型 6P)](https://akizukidenshi.com/catalog/g/g112806/) |
+| **PH Connector Housing 6P** | 4 | 6-pin plug housing (2 per side) | [[112799] PHR-6 (ハウジング 6P)](https://akizukidenshi.com/catalog/g/g112799/) |
+| **PH Connector Contact** | 24 | Crimp contact pins (12 per side)<br>(Pack size options: 10-pack or 100-pack) | [[112837] SPH-002T-P0.5L (100個入)](https://akizukidenshi.com/catalog/g/g112837/) or [[112809] SPH-002T-P0.5L (10個入)](https://akizukidenshi.com/catalog/g/g112809/) |
+| **Electronic Wire (AWG24)** | 1 set | Heat-resistant wire for making 6-core cable (10-15cm lengths) | [[110672] 耐熱電子ワイヤー 1m×10色](https://akizukidenshi.com/catalog/g/g110672/) or [[111091] 耐熱電子ワイヤー 黒色 20m](https://akizukidenshi.com/catalog/g/g111091/) |
+
 ## Hardware / Case Parts (ネジ・ケース類)
 
 | Part | Qty | Size / Specification | Notes |
