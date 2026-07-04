@@ -8,15 +8,17 @@ Below is the list of components required to build the **ThumbDay** keyboard.
 | :--- | :---: | :--- | :--- |
 | **PCB (基板)** | 1 set | Left & Right halves | Ordered via JLCPCB, PCBWay, etc. |
 | **Switch Plate (プレート)** | 1 set | Optional but recommended | 3D printed or FR4 plate |
-| **Controller (XIAO BLE)** | 2 | Microcontroller board | Bluetooth-enabled Xiao |
-| **Li-Po Battery (リポ電池)** | 2 | 3.7V battery (e.g. 100-300mAh) | Pay attention to size & polarities |
-| **Slide Switch (電源スイッチ)** | 2 | MSK-12C02 or similar SPDT | Power switch for wireless |
-| **MX/Choc Switches** | ~36-38 | Cherry MX or Kailh Choc switches | Select your preference (Linear/Tactile) |
-| **Hotswap Sockets** | ~36-38 | MX sockets / Choc sockets | For hot-swapping switches |
-| **Diodes (1N4148W)** | ~36-38 | SOD-123 surface mount diodes | Solder to back of PCB |
-| **Reset Switch** | 2 | 3x6x2.5mm SMD tactile switch | Reset button for bootloader |
+| **Controller (XIAO BLE)** | 2 | Seeed Studio XIAO BLE (nRF52840) | [[117341] Seeed XIAO BLE nRF52840](https://akizukidenshi.com/catalog/g/g117341/) |
+| **3.3V Boost Module** | 2 | Steps up battery voltage to 3.3V (1 per side) | [[116116] XCL103使用3.3V出力昇圧コンバーター](https://akizukidenshi.com/catalog/g/g116116/) |
+| **Battery Holder (単3/単4)** | 2 | AA or AAA battery box with pins/leads (1 per side) | [[100308] 電池ボックス 単3×1本](https://akizukidenshi.com/catalog/g/g100308/) or [[102670] 電池ボックス 単4×1本](https://akizukidenshi.com/catalog/g/g102670/) |
+| **AA or AAA Battery (乾電池)** | 2 | Single AA (単3) or AAA (単4) alkaline or NiMH battery per side | Local purchase |
+| **Rotary Encoder (EC11)** | 2 | EC11 compatible rotary encoder (1 per side)<br>*Note: Footprint can physically fit a TRRS jack instead, but TRRS operation is not officially guaranteed.* | Mounted on thumb clusters |
+| **MX/Choc Switches** | 36 | MX 5-pin or Choc V2 switches.<br>**WARNING**: Choc switches with 3 metal pins are NOT compatible. | Select linear/tactile/clicky |
+| **Hotswap Sockets** | 36 | MX or Choc hot-swap sockets | Match the switch type chosen above |
+| **Diodes (SMD)** | 38 | SOD-123 chip type (チップタイプ) surface mount diodes | 36 for switches + 2 for encoder switches |
+| **Slide Switch (電源スイッチ)** | 2 | Power ON/OFF switch (1 per side) | [[115370] スライドスイッチ ISH-1260-HA-G](https://akizukidenshi.com/catalog/g/g115370/) |
+| **Keycaps** | 36 | Keycaps matching the chosen switches | Column-staggered / split layout |
 | **Rubber Feet** | 4-8 | Anti-slip feet | Placed under bottom case |
-| **Keycaps** | 1 set | Column-staggered compatible caps | Blank or legend caps |
 
 ## Hardware / Case Parts (ネジ・ケース類)
 

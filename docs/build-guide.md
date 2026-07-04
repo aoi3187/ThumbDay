@@ -13,8 +13,9 @@ This document describes how to assemble the **ThumbDay** keyboard.
 ## Assembly Steps (組み立て手順)
 
 ### 1. Diodes (ダイオードのハンダ付け)
-- Pay close attention to the **polarity** (direction) of the diodes.
-- The black line on the diode must match the line/mark on the PCB footprint (usually marked with a line or square pad).
+- This board uses **SMD Chip type (チップタイプ) diodes** (SOD-123 package).
+- Pay close attention to the **polarity** (direction) of the diodes. The bar/line printed on the diode body must align with the line/mark on the PCB silkscreen.
+- Solder one pad first, place the diode with tweezers, heat the joint to secure it, then solder the other pad.
 
 ### 2. Hotswap Sockets (ソケットのハンダ付け)
 - Apply solder to one pad first.
@@ -22,17 +23,23 @@ This document describes how to assemble the **ThumbDay** keyboard.
 - Solder the other side.
 - Make sure the socket lies completely flat against the PCB.
 
-### 3. Reset Button & TRRS Jack (リセットスイッチとジャックのハンダ付け)
-- Solder the tactile switch (reset button) on each half.
-- Solder the TRRS/TRS jack (if using a cable connection between halves; note that for wireless-only setups, this is optional).
+### 3. Rotary Encoder or Optional TRRS Jack (エンコーダーのハンダ付け)
+- Solder the EC11-compatible rotary encoder on the thumb cluster of each half.
+- *Alternative*: The PCB footprint can physically fit a TRRS jack instead of the encoder, but note that TRRS operation is not officially guaranteed or supported in this revision.
 
-### 4. Controller Board (XIAO BLE) (コントローラーの取り付け)
-- Prepare the MCU headers or use spring pins (Conthrough) for hotswappable controllers.
-- Ensure the controller is oriented correctly according to the PCB marking.
-- **Wireless Setup**: Solder the slide switch for power (battery ON/OFF).
-- **Battery**: Connect the Li-Po battery to the battery pads on the XIAO BLE. Pay extreme attention to the **positive (+)** and **negative (-)** terminals to avoid short circuiting or fire.
+### 4. Controller Board (XIAO BLE) & Slide Switch (コントローラーとスイッチの取り付け)
+- Solder pin headers to the PCB, then mount the Seeed Studio XIAO BLE.
+- Ensure the controller is oriented correctly according to the PCB marking (USB port pointing outwards).
+- Solder the slide switch for power (battery ON/OFF).
 
-### 5. Switches & Keycaps (スイッチ・キーキャップの装着)
+### 5. 3.3V Boost Module & Battery Box (昇圧モジュールと電池ボックスの接続)
+- Solder the **3.3V Boost Converter Module** to the PCB or wire it between the battery box and the controller.
+- Connect the red (+) and black (-) leads from the AA/AAA battery box to the input of the 3.3V boost module.
+- Connect the boosted 3.3V output to the battery pads on the PCB or the XIAO BLE.
+- **WARNING**: Ensure correct polarity (positive/negative) at every stage to avoid damaging the controller or boost module.
+- Secure the battery box and boost module inside or under the case.
+
+### 6. Switches & Keycaps (スイッチ・キーキャップの装着)
 - Snap switches into the switch plate first, then insert them into the hot-swap sockets on the PCB.
 - Verify that no switch pins are bent before pushing them into the sockets.
 - Mount the keycaps.
@@ -41,7 +48,10 @@ This document describes how to assemble the **ThumbDay** keyboard.
 
 ## Firmware Flashing (ファームウェアの書き込み)
 
+Because this board does not feature a dedicated physical reset switch, use the following method to enter bootloader mode:
+
 1. Connect the left half (Central) to your computer using a USB cable.
-2. Double-tap the reset button to enter bootloader mode (it should appear as a USB mass storage drive).
-3. Drag and drop the left side firmware `.uf2` file into the drive.
-4. Repeat the same steps for the right half (Peripheral) using the right side `.uf2` file.
+2. **Enter Bootloader**: Press the tiny reset switch on the Seeed Studio XIAO BLE board twice quickly. (Alternatively, you can short the reset pads (`RST` and `GND`) twice quickly using tweezers.)
+3. The board should now appear as a USB mass storage drive on your computer.
+4. Drag and drop the left side firmware `.uf2` file into the drive.
+5. Repeat the same steps for the right half (Peripheral) using the right side `.uf2` file.
