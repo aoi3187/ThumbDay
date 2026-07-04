@@ -1,5 +1,10 @@
 # ThumbDay ⌨️
 
+> [!WARNING]
+> **Work In Progress (工事中)**
+> This repository is currently under construction. Hardware design files (PCB schematics and 3D CAD files) are currently placeholders and will be updated soon.
+> (現在、3D-CADデータおよび回路CADデータは準備中のため、仮ファイルを置いています。順次アップデート予定です。)
+
 ThumbDay is a custom wireless split keyboard featuring a compact layout (36 keys + 2 rotary encoders), powered by the **Seeed Studio XIAO BLE** microcontroller and running **ZMK Firmware**.
 
 This repository contains the complete package for building, configuring, and maintaining the keyboard, including hardware requirements, CAD directions, and firmware configurations.

@@ -1,5 +1,10 @@
 # 3D-CAD Files
 
+> [!WARNING]
+> **Under Construction (準備中)**
+> The 3D-CAD design files (STEP, STL, etc.) are currently under construction.
+> (現在、ケースやプレートの3Dデータは準備中です。データが確定次第、ここに追加されます。)
+
 Place your 3D CAD files for the case, plates, and keycaps here.
 
 ## Recommended formats

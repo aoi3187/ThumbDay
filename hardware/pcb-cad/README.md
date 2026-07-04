@@ -1,5 +1,10 @@
 # PCB Design Files
 
+> [!WARNING]
+> **Under Construction (準備中)**
+> The KiCad PCB design files and schematic files are currently under construction.
+> (現在、回路設計および基板設計データは準備中です。データが確定次第、ここに追加されます。)
+
 Place your schematic and circuit board layout files here.
 
 ## Software
