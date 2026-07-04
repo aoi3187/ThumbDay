@@ -8,7 +8,7 @@ Below is the list of components required to build the **ThumbDay** keyboard.
 | :--- | :---: | :--- | :--- |
 | **PCB (基板)** | 1 set | Left & Right halves | Ordered via JLCPCB, PCBWay, etc. |
 | **Switch Plate (プレート)** | 1 set | Optional but recommended | 3D printed or FR4 plate |
-| **Controller (XIAO BLE)** | 2 | Seeed Studio XIAO BLE (nRF52840) | [[117341] Seeed XIAO BLE nRF52840](https://akizukidenshi.com/catalog/g/g117341/) |
+| **Controller (XIAO BLE)** | 2 | Seeed Studio XIAO BLE (nRF52840) | [【M-17341】Seeed XIAO BLE nRF52840](https://akizukidenshi.com/catalog/g/g117341/) |
 | **3.3V Boost Module** | 2 | Steps up battery voltage to 3.3V (1 per side) | [[116116] XCL103使用3.3V出力昇圧コンバーター](https://akizukidenshi.com/catalog/g/g116116/) |
 | **Battery Holder (単3/単4)** | 2 | AA or AAA battery box with pins/leads (1 per side) | [[100308] 電池ボックス 単3×1本](https://akizukidenshi.com/catalog/g/g100308/) or [[102670] 電池ボックス 単4×1本](https://akizukidenshi.com/catalog/g/g102670/) |
 | **AA or AAA Battery (乾電池)** | 2 | Single AA (単3) or AAA (単4) alkaline or NiMH battery per side | Local purchase |
